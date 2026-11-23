@@ -6,6 +6,7 @@
 import aureliaShot from '../assets/projects/aurelia-jewellery.webp';
 import connectlyShot from '../assets/projects/connectly.webp';
 import medikartShot from '../assets/projects/medikart.webp';
+import sniperscopeShot from '../assets/projects/sniperscope.webp';
 
 export const projects = [
   {
@@ -68,6 +69,22 @@ export const projects = [
     ],
     image: medikartShot,
     live: 'https://medikart-t0dg.onrender.com',
+    github: '',
+  },
+  {
+    title: 'SniperCoding',
+    tagline: 'Stock Market & Coding Academy',
+    description:
+      'An education platform for stock market and coding courses, taught by practising traders and engineers. Visitors explore trading, investing, F&O and web development courses, follow the day\'s NSE market action and join a 15,000+ learner community.',
+    tech: ['React', 'React Router', 'Vite', 'Tailwind CSS', 'Netlify'],
+    highlights: [
+      'Live-style ticker tape and end-of-day NSE overview with advances / declines, top gainers, losers and most active stocks',
+      'Stock market and coding course catalogue with online and offline batches',
+      'Community, student reviews, FAQ and admission enquiry flows',
+      'Limited-time offer banner with countdown timer and light / dark theme',
+    ],
+    image: sniperscopeShot,
+    live: 'https://sniperscope.netlify.app',
     github: '',
   },
   {
