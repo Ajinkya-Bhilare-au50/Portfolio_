@@ -69,7 +69,7 @@ const Hero = () => {
             I build fast, scalable and modern web applications using React, Node.js and Tailwind CSS.
           </p>
 
-          <div data-aos="fade-up" data-aos-delay="350" className="flex flex-row items-center gap-4 w-full">
+          <div data-aos="fade-up" data-aos-delay="350" className="flex flex-row flex-wrap items-center gap-3 md:gap-4 w-full">
             <a
               href="#projects"
               className="px-6 py-2.5 md:px-7 md:py-3 text-xs md:text-sm rounded-full bg-white text-black font-bold hover:bg-brand hover:text-white transition-all duration-300 hover:-translate-y-0.5 shadow-lg inline-block text-center"
@@ -81,6 +81,12 @@ const Hero = () => {
               className="px-6 py-2.5 md:px-7 md:py-3 text-xs md:text-sm rounded-full bg-black/10 border border-white text-white font-bold hover:bg-white/10 transition-all duration-300 backdrop-blur-md hover:-translate-y-0.5 inline-block text-center"
             >
               Contact Me
+            </a>
+            <a
+              href="#projects"
+              className="px-6 py-2.5 md:px-7 md:py-3 text-xs md:text-sm rounded-full bg-black/10 border border-white text-white font-bold hover:bg-white/10 transition-all duration-300 backdrop-blur-md hover:-translate-y-0.5 inline-block text-center"
+            >
+              Projects
             </a>
           </div>
 
