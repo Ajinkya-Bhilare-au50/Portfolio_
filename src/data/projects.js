@@ -7,8 +7,25 @@ import aureliaShot from '../assets/projects/aurelia-jewellery.webp';
 import connectlyShot from '../assets/projects/connectly.webp';
 import medikartShot from '../assets/projects/medikart.webp';
 import sniperscopeShot from '../assets/projects/sniperscope.webp';
+import easyhrShot from '../assets/projects/easyhr.webp';
 
 export const projects = [
+  {
+    title: 'EasyHR',
+    tagline: 'Multi-Company HR Management Platform',
+    description:
+      'A people-operations workspace for multinational teams, where each company gets its own isolated workspace. Employees check in, apply for leave and browse the org chart, while managers and HR approve requests and run reports, with every change audit-logged.',
+    tech: ['Next.js', 'React', 'Node.js', 'Railway'],
+    highlights: [
+      'One-click office / home check-in with shift timings, worked hours and monthly attendance summaries',
+      'Leave balances (casual, sick, privilege, comp-off, LOP), leave requests and optional holidays with manager approval',
+      'Separate company workspaces with role-based access for employees, managers, HR admins and leadership',
+      'Org chart, people search, birthdays, upcoming holidays and admin reports',
+    ],
+    image: easyhrShot,
+    live: 'https://easyhr.up.railway.app',
+    github: '',
+  },
   {
     title: 'Aurelia Fine Jewellery',
     tagline: 'Luxury E-Commerce Storefront',
